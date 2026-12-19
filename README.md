@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <samp>CODE / DATA / ALGORITHMS / INTELLIGENT SYSTEMS</samp>
+  <samp>"We are different by degrees, not by kind" — Charles Darwin</samp>
 </p>
 
 <p align="center">
